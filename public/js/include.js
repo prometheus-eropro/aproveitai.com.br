@@ -73,3 +73,14 @@ const ano = document.getElementById("anoSistema");
 if (ano) {
     ano.textContent = new Date().getFullYear();
 }
+/* ============================
+   CARREGAR ANALYTICS
+============================ */
+
+(function loadAnalytics() {
+    // Load Vercel Analytics script
+    const analyticsScript = document.createElement('script');
+    analyticsScript.defer = true;
+    analyticsScript.src = '/_vercel/insights/script.js';
+    document.head.appendChild(analyticsScript);
+})();
