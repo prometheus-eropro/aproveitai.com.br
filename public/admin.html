@@ -7,16 +7,20 @@
   - Criar: clientes/parceiros/beneficio/promocao (actions criar_*)
   - Relatório: action=relatorioGeral
   - Gerar PDFs: action=gerarContrato (parceiro) / action=gerar_termos_cliente (cliente)
-<script>
-  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-</script>
-<script defer src="/_vercel/insights/script.js"></script>
-  - JSONP (sem CORS): injeta <script> com callback
+ - JSONP (sem CORS): injeta <script> com callback
 ========================================================= -->
 
 <!doctype html>
 <html lang="pt-br">
-<head>
+<head>  
+<script>
+  window.va = window.va || function () {
+    (window.vaq = window.vaq || []).push(arguments);
+  };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+
+  
 <meta name="theme-color" content="#0a7a2a">
 
 <meta name="mobile-web-app-capable" content="yes">
