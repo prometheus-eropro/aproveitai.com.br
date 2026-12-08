@@ -1181,6 +1181,17 @@ onclick="voltarPagina()"
 ⬅️ Voltar
 </button>
 
+<div style="text-align:center;font-size:12px;color:#666;padding:8px;">
+  Versão: <span id="versaoSistema">—</span>
+</div>
 
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const elemento = document.getElementById("versaoSistema");
+  if (elemento && typeof CONFIG !== "undefined") {
+    elemento.textContent = CONFIG.versao;
+  }
+});
+</script>
 </body>
 </html>
