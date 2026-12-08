@@ -1,6 +1,6 @@
 const CONFIG = {
 
-    versao: "2026.11.20 # 03 #",
+    versao: "2026.12.08 # 01 #",
     empresa: "PROMETHEUS EROPRO",
     plataforma: "PROMETHEUS HUB",
     sistema: "Cartão AproveitAI",
